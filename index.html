@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>站点名称 · 一句话介绍</title>
+<meta name="description" content="这里写站点的一句话介绍，会出现在搜索结果里。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/">SITE<span>.</span></a>
+  <nav>
+    <a href="/" aria-current="page">首页</a>
+    <a href="/posts/">文章</a>
+    <a href="/about/">关于</a>
+  </nav>
+  <button id="theme" class="theme" type="button" aria-label="切换深浅色">◐</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">骨架已就位</p>
+    <h1>先有架子，<br>再长内容。</h1>
+    <p class="lede">这是能用的最小站：三个页面、一份样式、零构建。改字就行，别急着改结构。</p>
+    <div class="actions">
+      <a class="btn primary" href="/posts/">看列表</a>
+      <a class="btn" href="/about/">关于这里</a>
+    </div>
+  </section>
+
+  <section class="cards" aria-label="占位区块">
+    <article class="card">
+      <h2>01 · 区块一</h2>
+      <p>三栏卡片，窄屏自动叠成一列。内容以后填，先占位。</p>
+    </article>
+    <article class="card">
+      <h2>02 · 区块二</h2>
+      <p>要加第四栏就复制一个 <code>.card</code>，网格自己会排。</p>
+    </article>
+    <article class="card">
+      <h2>03 · 区块三</h2>
+      <p>文字全在 HTML 里，没有前端渲染，搜索引擎直接读得到。</p>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year">2026</span> 站点名称</span>
+  <span>静态托管 · 无追踪脚本</span>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# Cloudflare Pages 重定向表，语法：/旧路径 /新路径 301
+# 例： /old-post/ /posts/new-post/ 301
