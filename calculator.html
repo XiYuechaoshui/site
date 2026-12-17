@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>单均利润计算器 · 即时零售行业分析</title>
+<meta name="description" content="拖动参数，算算一单即时零售订单的利润、盈亏平衡客单价与履约成本占比。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">即时零售<span>·</span></a>
+  <nav aria-label="主导航">
+    <a href="index.html">首页</a>
+    <a href="market.html">市场</a>
+    <a href="competition.html">格局</a>
+    <a href="economics.html">单均账本</a>
+    <a href="trends.html">趋势</a>
+    <a href="calculator.html" aria-current="page">计算器</a>
+    <a href="quiz.html">小测验</a>
+    <a href="about.html">关于</a>
+  </nav>
+  <button class="theme" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+</header>
+<main>
+<section class="page-hero">
+  <p class="eyebrow">05 · 计算器</p>
+  <h1>单均利润计算器</h1>
+  <p class="lede">拖动参数，看看一单 30 分钟的钱怎么走。预设了低、中、高三档，也可以自己调。</p>
+</section>
+
+<section class="section">
+  <div class="calc-grid">
+    <div class="panel">
+      <div class="preset-group" role="group" aria-label="预设档位">
+        <button class="preset" type="button" data-preset="35,18,7.0,1.5,1.5">低客单档</button>
+        <button class="preset active" type="button" data-preset="55,20,7.5,2.0,1.5">中客单档</button>
+        <button class="preset" type="button" data-preset="90,22,8.5,2.5,1.2">高客单档</button>
+      </div>
+      <div class="field">
+        <label for="calc-price">客单价 <output id="out-price">55 元</output></label>
+        <input id="calc-price" type="range" min="20" max="150" step="1" value="55">
+      </div>
+      <div class="field">
+        <label for="calc-margin">综合毛利率 <output id="out-margin">20.0%</output></label>
+        <input id="calc-margin" type="range" min="5" max="40" step="0.5" value="20">
+      </div>
+      <div class="field">
+        <label for="calc-fulfil">履约成本（拣货打包 + 配送） <output id="out-fulfil">7.5 元</output></label>
+        <input id="calc-fulfil" type="range" min="2" max="20" step="0.1" value="7.5">
+      </div>
+      <div class="field">
+        <label for="calc-fixed">分摊固定成本（仓租、设备、系统） <output id="out-fixed">2.0 元</output></label>
+        <input id="calc-fixed" type="range" min="0" max="10" step="0.1" value="2">
+      </div>
+      <div class="field">
+        <label for="calc-promo">营销与补贴 <output id="out-promo">1.5 元</output></label>
+        <input id="calc-promo" type="range" min="0" max="10" step="0.1" value="1.5">
+      </div>
+    </div>
+
+    <aside class="result-panel panel" aria-live="polite">
+      <p class="eyebrow">单均利润</p>
+      <div class="profit-big" id="calc-profit">0.00 元</div>
+      <p class="small muted" id="calc-profit-note"></p>
+      <div class="ledger">
+        <div><span>毛利额（客单价 × 毛利率）</span><b id="calc-gross"></b></div>
+        <div><span>履约成本</span><b id="calc-fulfil-val"></b></div>
+        <div><span>分摊固定成本</span><b id="calc-fixed-val"></b></div>
+        <div><span>营销与补贴</span><b id="calc-promo-val"></b></div>
+        <div class="total"><span>= 单均利润</span><b id="calc-profit2"></b></div>
+      </div>
+      <div class="mini-stats">
+        <div><span>盈亏平衡客单价</span><b id="calc-be"></b></div>
+        <div><span>履约成本占客单价</span><b id="calc-ratio"></b></div>
+      </div>
+    </aside>
+  </div>
+  <p class="small muted">* 示意测算模型，用于理解结构，不是任何公司的披露数据。公式：单均利润 = 客单价 × 综合毛利率 − 履约成本 − 分摊固定成本 − 营销与补贴；盈亏平衡客单价 =（履约成本 + 固定分摊 + 补贴）÷ 毛利率。</p>
+</section>
+
+<section class="section">
+  <div class="note"><b>玩一下：</b>把客单价从 55 拉到 65，或把履约成本从 7.5 压到 6.5，看看单均利润变化多少；再把补贴从 1.5 拉到 0，模拟“补贴退坡”。你会更直观地理解为什么报告说“只有履约成本能随密度自动变好”。</div>
+</section>
+
+<section class="section">
+  <a class="btn" href="quiz.html">下一站：做个小测验 →</a>
+</section>
+</main>
+<footer class="site-footer">
+  <span>© <span id="year">2026</span> 即时零售行业分析 · 电子商务课程小组作业</span>
+  <span><a href="about.html">数据来源与说明</a></span>
+</footer>
+<script src="assets/app.js" defer></script>
+<script src="assets/calculator.js" defer></script>
+</body>
+</html>

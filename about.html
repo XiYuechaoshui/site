@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于本站 · 即时零售行业分析</title>
+<meta name="description" content="即时零售行业分析网站的制作说明、小组分工、数据来源与免责声明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">即时零售<span>·</span></a>
+  <nav aria-label="主导航">
+    <a href="index.html">首页</a>
+    <a href="market.html">市场</a>
+    <a href="competition.html">格局</a>
+    <a href="economics.html">单均账本</a>
+    <a href="trends.html">趋势</a>
+    <a href="calculator.html">计算器</a>
+    <a href="quiz.html">小测验</a>
+    <a href="about.html" aria-current="page">关于</a>
+  </nav>
+  <button class="theme" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+</header>
+<main>
+<section class="page-hero">
+  <p class="eyebrow">关于</p>
+  <h1>关于本站</h1>
+  <p class="lede">这是一个电子商务课程的实训作品：把一份小组行业分析做成可浏览、可交互的静态网站。</p>
+</section>
+
+<section class="section grid cols-2">
+  <div class="panel">
+    <h2>这是什么</h2>
+    <p class="muted">本站以“即时零售”行业为主题，把小组商业分析报告拆成市场、格局、单均账本、趋势、计算器和小测验几个部分，用于课程展示与网页制作练习，非商业用途。</p>
+    <p class="muted">网站为纯静态页面，无后端、无用户数据收集。</p>
+  </div>
+  <div class="panel">
+    <h2>谁做的</h2>
+    <p class="muted">电子商务课程 · 第 4 组</p>
+    <p class="muted">组员：吴庆南、谭嘉顺、胡田润、杨梓航、李昂</p>
+    <p class="muted small">课程名称、指导教师、学号等信息以最终提交的实训报告为准。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>数据来源</h2>
+    <ul class="clean-list">
+      <li>商务部研究院《即时零售行业发展报告（2025）》；中商产业研究院；商务部等九部门《关于加快零售业创新发展的意见》（2026 年 7 月）。</li>
+      <li>易观分析、国信证券、高盛、艾瑞咨询的份额数据，以及美团、淘宝、京东、抖音等平台的公开信息，均转引自小组《即时零售行业商业分析》报告及汇报 PPT。</li>
+      <li>市场规模预测、份额口径、单均利润算例均为原机构或小组报告观点；本站仅做整理与可视化展示，不构成投资或经营建议。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel">
+    <h2>制作与预览</h2>
+    <p class="muted">网站使用 HTML + CSS + 原生 JavaScript 手写，零构建、零依赖；通过免费静态托管平台发布。页面全部使用相对路径，既能在项目子路径下访问，也能在本地直接预览：</p>
+    <p><code>python -m http.server 8100</code>，然后访问 <code>http://localhost:8100/</code>。</p>
+    <p class="muted small">风格说明：支持浅色 / 深色主题切换（右上角按钮），交互功能包括份额口径切换、单均利润计算器与小测验。</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <span>© <span id="year">2026</span> 即时零售行业分析 · 电子商务课程小组作业</span>
+  <span><a href="about.html">数据来源与说明</a></span>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,52 +1,45 @@
-# 静态站骨架
+# 即时零售行业分析 · 静态网站
 
-零构建、纯静态。任何托管都能吃，推荐 Cloudflare Pages。
+把电子商务课程的小组行业分析做成可浏览、可交互的纯静态网站。零构建、零依赖，任何静态托管都能部署。
 
 ## 本地预览
 
 ```bash
 cd _out/web-starter
 python -m http.server 8100
-# 打开 http://127.0.0.1:8100
+# 打开 http://127.0.0.1:8100/
 ```
 
-没有 python 就用 `npx serve .`，或者直接双击 index.html（相对路径会失效，别用）。
+也可以 `npx serve .`，但不要直接双击 index.html——`file://` 下部分功能会失效。
 
-## 目录
+## 页面
 
-```
-index.html        首页
-about/index.html  关于
-posts/index.html  文章列表
-404.html          找不到
-assets/style.css  全部样式（改颜色看 :root 变量）
-assets/app.js     主题切换 + 年份
-_headers          Cloudflare Pages 安全头
-_redirects        Cloudflare Pages 重定向表
-```
+| 文件 | 内容 |
+| --- | --- |
+| index.html | 首页：核心判断、关键数据、全站导航 |
+| market.html | 市场：规模、品类结构、用户画像 |
+| competition.html | 格局：四家平台、机构口径切换、战略群组 |
+| economics.html | 单均账本：公式、三档算例、盈亏平衡、四个杠杆 |
+| trends.html | 趋势：四条趋势、三情景、五力速览 |
+| calculator.html | 单均利润计算器（交互） |
+| quiz.html | 6 题小测验（交互、带解析） |
+| about.html | 制作说明、小组、数据来源、免责声明 |
+| 404.html | 找不到页面 |
 
-## 上线两条路
+## 资源
 
-### A. Cloudflare Pages（推荐：免费、不限流量、CDN 覆盖好）
+- `assets/style.css`：全部样式，改色看顶部 `:root` 变量；支持浅色/深色主题（跟随系统，右上角可切换）
+- `assets/app.js`：主题切换、页脚年份、标签页切换
+- `assets/calculator.js`：单均利润计算器逻辑
+- `assets/quiz.js`：测验题库与判分
+- `favicon.svg`：站点图标
 
-1. 把本目录推到 GitHub 仓库（`git init && git add . && git commit -m "init"`）
-2. 打开 https://dash.cloudflare.com → Workers & Pages → Create → Pages → Connect to Git
-3. 选仓库，构建命令留空，输出目录填 `/`，部署
-4. 得到 `https://<项目名>.pages.dev`，几秒生效
-5. 以后 `git push` 自动重新部署
+## 注意
 
-自定义域名：Pages 项目 → Custom domains → 添加，按提示加 CNAME。
-域名本身要买（.top/.xyz 首年十几块），pp.ua 免费但要审核。
+- 所有链接与资源都使用**相对路径**，这样在项目子路径（`/site/`）下也能正常加载。
+- 没有后端、没有追踪脚本，也不收集任何数据。
+- 单均利润模型为示意测算，不是任何公司的披露数据。
 
-### B. GitHub Pages
+## 上线
 
-1. 推到 GitHub，Settings → Pages → Source 选 Deploy from a branch，选 `main` / `/`
-2. 等一两分钟，地址是 `https://<用户名>.github.io/<仓库>/`
-3. 仓库根目录的 `.nojekyll` 别删——它挡掉 Jekyll 把下划线开头的目录吃掉
-4. 国内网络访问 github.io 经常被污染或重置，只有境外稳定
-
-## 改哪里
-
-- 站名：每个 HTML 的 `<title>` 和 `.brand`
-- 颜色：`assets/style.css` 顶部 `:root` 的 `--accent`
-- 导航：三个页面各有一份 `<nav>`，改一处就得三处一起改（这是纯静态的代价）
+推送到代码托管平台的 `main` 分支，在平台设置里把 Pages 源指向 `main` / 根目录即可，无需构建命令。

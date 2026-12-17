@@ -3,53 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>站点名称 · 一句话介绍</title>
-<meta name="description" content="这里写站点的一句话介绍，会出现在搜索结果里。">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css">
+<title>即时零售：30 分钟的生意，谁在买单？ · 即时零售行业分析</title>
+<meta name="description" content="即时零售行业分析网站：市场规模、竞争格局、单均利润模型、趋势情景、小测验。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="/">SITE<span>.</span></a>
-  <nav>
-    <a href="/" aria-current="page">首页</a>
-    <a href="/posts/">文章</a>
-    <a href="/about/">关于</a>
+  <a class="brand" href="index.html">即时零售<span>·</span></a>
+  <nav aria-label="主导航">
+    <a href="index.html" aria-current="page">首页</a>
+    <a href="market.html">市场</a>
+    <a href="competition.html">格局</a>
+    <a href="economics.html">单均账本</a>
+    <a href="trends.html">趋势</a>
+    <a href="calculator.html">计算器</a>
+    <a href="quiz.html">小测验</a>
+    <a href="about.html">关于</a>
   </nav>
-  <button id="theme" class="theme" type="button" aria-label="切换深浅色">◐</button>
+  <button class="theme" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
 </header>
-
 <main>
-  <section class="hero">
-    <p class="eyebrow">骨架已就位</p>
-    <h1>先有架子，<br>再长内容。</h1>
-    <p class="lede">这是能用的最小站：三个页面、一份样式、零构建。改字就行，别急着改结构。</p>
-    <div class="actions">
-      <a class="btn primary" href="/posts/">看列表</a>
-      <a class="btn" href="/about/">关于这里</a>
-    </div>
-  </section>
+<section class="hero">
+  <p class="eyebrow">电子商务 · 行业分析网站</p>
+  <h1>即时零售：<br>30 分钟的生意，<br>谁在买单？</h1>
+  <p class="lede">即时零售不是“更快的外卖”，而是<strong>把实体门店的库存变成线上可售库存</strong>的生意。它的增长来自对日常超市采购的替代，天花板不在需求侧，而在履约成本。</p>
+  <div class="actions">
+    <a class="btn primary" href="market.html">从市场规模开始看</a>
+    <a class="btn" href="calculator.html">算算一单赚不赚钱</a>
+  </div>
+</section>
 
-  <section class="cards" aria-label="占位区块">
+<section class="section" aria-label="关键数据">
+  <div class="stat-grid">
+    <div class="stat"><b>7810<small>亿元</small></b><span>2024 年即时零售成交规模，同比 +20.15%</span></div>
+    <div class="stat"><b>2<small>万亿元</small></b><span>2030 年市场规模预测（商务部研究院）</span></div>
+    <div class="stat"><b>≈78<small>%</small></b><span>生鲜、酒水、米面粮油合计占品类结构</span></div>
+    <div class="stat"><b>8.4<small>%</small></b><span>京东秒送份额（2025Q4，易观口径）</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <p class="eyebrow">核心判断</p>
+    <h2>六条结论，看懂这个行业</h2>
+  </div>
+  <div class="grid cols-3">
     <article class="card">
-      <h2>01 · 区块一</h2>
-      <p>三栏卡片，窄屏自动叠成一列。内容以后填，先占位。</p>
+      <span class="tag">01</span>
+      <h3>替代，而非扩张</h3>
+      <p>生鲜、酒水、米面粮油合计约 78%，即时零售替代的是“下楼去超市”，不是“上淘宝”。它注定低客单、高频次、重履约。</p>
     </article>
     <article class="card">
-      <h2>02 · 区块二</h2>
-      <p>要加第四栏就复制一个 <code>.card</code>，网格自己会排。</p>
+      <span class="tag">02</span>
+      <h3>硬通货是密度</h3>
+      <p>前置仓、闪电仓、门店的密度决定履约半径与单位成本。份额是密度的结果，不是原因。</p>
     </article>
     <article class="card">
-      <h2>03 · 区块三</h2>
-      <p>文字全在 HTML 里，没有前端渲染，搜索引擎直接读得到。</p>
+      <span class="tag">03</span>
+      <h3>万亿规模 ≠ 万亿利润</h3>
+      <p>价值创造集中在中游履约段，价值捕获却集中在平台流量段——这个错位就是“行业不赚钱”的结构性原因。</p>
     </article>
-  </section>
+    <article class="card">
+      <span class="tag">04</span>
+      <h3>份额要看口径</h3>
+      <p>同一季度四家机构给出的份额可差约 10 个百分点。任何排名都要声明口径、注明时点、交叉验证。</p>
+    </article>
+    <article class="card">
+      <span class="tag">05</span>
+      <h3>单均模型决定生死</h3>
+      <p>客单价与履约成本之间那十几元的差，就是全部战争；四个杠杆里，唯一能随密度自动变好的只有履约成本。</p>
+    </article>
+    <article class="card">
+      <span class="tag">06</span>
+      <h3>政策在替行业“去补贴化”</h3>
+      <p>禁止强制商户承担补贴、叫停“0 元购”：短期压增速，长期利好头部与合规经营者。</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <p class="eyebrow">本站目录</p>
+    <h2>从哪里开始？</h2>
+  </div>
+  <div class="grid cols-3">
+    <a class="card link-card" href="market.html"><span class="tag">01 · 市场</span><h3>市场规模与需求结构</h3><p>两年跨万亿，六年后翻一倍半：谁在买、买什么、在哪买。</p></a>
+    <a class="card link-card" href="competition.html"><span class="tag">02 · 格局</span><h3>四路玩家与口径陷阱</h3><p>淘宝 vs 美团的一年翻转；为什么同一季度四家机构排位不同。</p></a>
+    <a class="card link-card" href="economics.html"><span class="tag">03 · 账本</span><h3>一单 30 分钟的钱怎么走</h3><p>单均利润公式、三档算例、盈亏平衡点与四个杠杆。</p></a>
+    <a class="card link-card" href="trends.html"><span class="tag">04 · 趋势</span><h3>2026—2030 的三条路</h3><p>四条趋势、乐观/基准/悲观三情景，以及该盯哪些信号。</p></a>
+    <a class="card link-card" href="calculator.html"><span class="tag">05 · 计算器</span><h3>单均利润计算器</h3><p>拖动参数，看客单价、毛利率、履约成本如何决定一单赚不赚钱。</p></a>
+    <a class="card link-card" href="quiz.html"><span class="tag">06 · 小测验</span><h3>6 题检验一下</h3><p>市场规模、口径差异、杠杆判断——看看记住了多少。</p></a>
+  </div>
+</section>
+
+<section class="section">
+  <blockquote class="quote">即时零售卖的不是“快”，是“确定性”；而确定性，从来都是用成本堆出来的。<small>—— 小组报告结语</small></blockquote>
+</section>
 </main>
-
 <footer class="site-footer">
-  <span>© <span id="year">2026</span> 站点名称</span>
-  <span>静态托管 · 无追踪脚本</span>
+  <span>© <span id="year">2026</span> 即时零售行业分析 · 电子商务课程小组作业</span>
+  <span><a href="about.html">数据来源与说明</a></span>
 </footer>
-<script src="/assets/app.js" defer></script>
+<script src="assets/app.js" defer></script>
 </body>
 </html>
