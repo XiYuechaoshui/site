@@ -384,3 +384,12 @@ img,svg{display:block;max-width:100%}
   .about-hero p{font-size:14px;max-width:660px}
   .about-cat p{font-size:12.5px}
 }
+
+/* 商品实拍图（替换原矢量插画） */
+.card .thumb,.row .thumb,.cart-row .thumb,.hero{position:relative;overflow:hidden}
+.card .thumb{display:block}
+.thumb img,.hero img,.ico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.ico{position:relative;overflow:hidden;border-radius:10px}
+.about-photo{max-width:860px;margin:16px 16px 0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.about-photo img{display:block;width:100%;height:220px;object-fit:cover}
+@media(min-width:960px){.about-photo{margin:16px auto 0}.about-photo img{height:320px}}

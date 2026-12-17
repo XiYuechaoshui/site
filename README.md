@@ -34,7 +34,7 @@ python -m http.server 8100
 
 - 购物车：`localStorage.lx30_cart`；订单：`localStorage.lx30_orders`；收货信息：`localStorage.lx30_addr`
 - 清空演示数据：浏览器控制台执行 `localStorage.clear()`
-- 支付、登录、真实库存与后台均未接入；商品图是本地 SVG 插画，可换成实拍图
+- 支付、登录、真实库存与后台均未接入；商品图是本地保存的实拍照片（来自 Pexels 免费图库）
 - 课程项目演示站点，价格、库存、评价均为示意，不构成真实销售
 
 ## 目录
@@ -47,8 +47,14 @@ python -m http.server 8100
 └─ assets/
    ├─ style.css   版式（移动端优先，900px 断点切桌面端 1180 栅格）
    ├─ data.js     门店、分类、商品、运费、时段数据
-   ├─ art.js      八个内联 SVG 商品插画（离线可用）
+   ├─ art.js      商品实拍图映射（离线可用）
    └─ app.js      购物车 / 订单 / 地址逻辑
 ```
 
 > 部署：所有页面用相对路径，可直接发布到 GitHub Pages 等任意静态托管；`.nojekyll`、`_headers`、`_redirects` 已保留。
+
+## 图片
+
+- 商品与门店照片来自免费图库 [Pexels](https://www.pexels.com/)，已下载到 `assets/img/`（noodles / coffee / biscuit / tissue / bandage / cable / water / apple / store），不依赖外链，断网也能显示。
+- 商品卡片与详情页使用 `object-fit: cover` 裁切，换图时覆盖同名文件即可；插画映射写在 `assets/art.js`。
+- 照片仅作课程作业展示，不用于商业用途。
