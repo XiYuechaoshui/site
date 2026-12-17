@@ -267,8 +267,8 @@ img,svg{display:block;max-width:100%}
   .section-title{font-size:19px;letter-spacing:.4px}
   .section-more{font-size:13px}
   .scenes{gap:16px}
-  .scene{padding:18px 16px;text-align:left;display:flex;align-items:center;gap:14px}
-  .scene .ico{width:48px;height:48px;margin:0;flex:0 0 48px}
+  .scene{padding:18px 16px;text-align:left;display:grid;grid-template-columns:48px 1fr;column-gap:14px;row-gap:2px;align-items:center}
+  .scene .ico{width:48px;height:48px;margin:0;grid-row:span 2}
   .scene b{font-size:15.5px;display:block}
   .scene span{font-size:12px}
   .banner{margin:24px 32px 0;padding:22px 28px;border-radius:18px}
@@ -322,6 +322,15 @@ img,svg{display:block;max-width:100%}
   .buybar .inner{width:100%}
   .empty{padding:90px 20px;font-size:14px}
   .toast{bottom:40px}
+}
+@media (min-width:900px) and (max-width:1080px){
+  .topbar{gap:14px;padding-left:20px;padding-right:20px}
+  .brandline{flex:0 0 auto}
+  .brandtag{display:none}
+  .brandname{white-space:nowrap}
+  .topnav{gap:14px;flex:0 0 auto}
+  .topnav a{white-space:nowrap}
+  .searchbar{width:200px;max-width:200px;min-width:120px;flex:0 1 200px}
 }
 @media (min-width:1280px){
   .grid{grid-template-columns:repeat(4,1fr);gap:20px}
